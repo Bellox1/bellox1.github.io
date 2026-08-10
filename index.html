@@ -1163,6 +1163,7 @@
         <a href="#about" onclick="closeMob()"><span data-fr>À propos</span><span data-en>About me</span></a>
         <a href="#journey" onclick="closeMob()"><span data-fr>Parcours</span><span data-en>Journey</span></a>
         <a href="#projects" onclick="closeMob()"><span data-fr>Projets</span><span data-en>Projects</span></a>
+        <a href="#motivation" onclick="closeMob()"><span data-fr>Motivation</span><span data-en>Motivation</span></a>
         <a href="all_projet.html" onclick="closeMob()"><span data-fr>Tous mes projets</span><span data-en>All my projects</span></a>
         <a href="#contact" onclick="closeMob()">Contact</a>
         <a href="https://wa.me/2290146862536" target="_blank" onclick="closeMob()" style="margin-top: 10px;">
@@ -1191,6 +1192,7 @@
         <li><a href="#about" data-fr>À propos</a><a href="#about" data-en>About me</a></li>
         <li><a href="#journey" data-fr>Parcours</a><a href="#journey" data-en>Journey</a></li>
         <li><a href="#projects" data-fr>Projets</a><a href="#projects" data-en>Projects</a></li>
+        <li><a href="#motivation" data-fr>Motivation</a><a href="#motivation" data-en>Motivation</a></li>
         <li><a href="all_projet.html" data-fr>Tous mes projets</a><a href="all_projet.html" data-en>All my projects</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="CV.pdf" download="CV_BELLO_Matinou.pdf" style="color: var(--accent2);"><span data-fr>Mon CV (PDF)</span><span data-en>My CV (PDF)</span></a></li>
@@ -1404,7 +1406,7 @@
     <div class="wrap-projects">
       <div class="proj-header reveal">
         <div>
-          <p class="s-label">03 — <span data-fr>Projets</span><span data-en>Projects</span></p>
+          <p class="s-label">03 <span data-fr>Projets</span><span data-en>Projects</span></p>
           <h2 class="s-title" data-fr>Projets Réalisés</h2>
           <h2 class="s-title" data-en>Key Projects</h2>
         </div>
@@ -1580,6 +1582,29 @@
     </section>
 
 
+  <!-- ══════ MOTIVATION ══════ -->
+  <section id="motivation" class="section">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="s-label">04 <span data-fr>Motivation</span><span data-en>Motivation</span></p>
+        <h2 class="s-title" data-fr>Ce qui me motive</h2>
+        <h2 class="s-title" data-en>What drives me</h2>
+      </div>
+      <div class="skills-grid" style="margin-top: 40px;">
+        <div class="skill-card reveal">
+          <div class="skill-card-head" style="color: var(--accent); font-size: 0.75rem;"><span data-fr>En entreprise</span><span data-en>In a company</span></div>
+          <p class="fact-txt" style="margin-top: 16px;" data-fr>Je suis motivé par les environnements où je peux relever des défis techniques, apprendre continuellement et collaborer avec d'autres professionnels. J'aime contribuer à des projets concrets, proposer des solutions et voir l'impact réel de mon travail sur les objectifs de l'équipe et de l'entreprise.</p>
+          <p class="fact-txt" style="margin-top: 16px;" data-en>I am driven by environments where I can take on technical challenges, keep learning continuously and collaborate with other professionals. I enjoy contributing to concrete projects, proposing solutions and seeing the real impact of my work on the team's and the company's goals.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head" style="color: var(--accent2); font-size: 0.75rem;"><span data-fr>En freelance</span><span data-en>As a freelancer</span></div>
+          <p class="fact-txt" style="margin-top: 16px;" data-fr>Ma motivation vient de la possibilité de transformer les besoins et les idées de mes clients en solutions concrètes et utiles. J'apprécie l'autonomie, la diversité des projets et surtout la satisfaction de créer des solutions qui répondent réellement aux problématiques de chaque client.</p>
+          <p class="fact-txt" style="margin-top: 16px;" data-en>My motivation comes from the ability to turn my clients' needs and ideas into concrete, useful solutions. I appreciate the autonomy, the diversity of projects and above all the satisfaction of creating solutions that truly address each client's challenges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ══════ FUN FACTS ══════ -->
   <section id="about" class="section">
     <div class="wrap">
@@ -1595,15 +1620,6 @@
           </div>
         </div>
         <div class="facts-col" style="margin-top: 0;">
-        <div class="fact-row reveal">
-          <div class="fact-emoji">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#f5a76c" stroke-width="1.8" width="20" height="20">
-              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-            </svg>
-          </div>
-          <p class="fact-txt" data-fr>Toujours curieux d'apprendre — chaque semaine, un nouvel outil, un nouveau paradigme.</p>
-          <p class="fact-txt" data-en>Always curious to learn — every week, a new tool, a new paradigm.</p>
-        </div>
         <div class="fact-row reveal">
           <div class="fact-emoji">
             <svg viewBox="0 0 24 24" fill="none" stroke="#5be0a8" stroke-width="1.8" width="20" height="20">
@@ -1808,7 +1824,7 @@
       });
     }
 
-    const spyIds = ['skills', 'about', 'journey', 'projects', 'contact'];
+    const spyIds = ['skills', 'journey', 'projects', 'motivation', 'about', 'contact'];
     function setActiveSection() {
       const probe = window.scrollY + 160;
       let current = '';
