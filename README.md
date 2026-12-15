@@ -4,7 +4,7 @@ Je suis **Développeur Full Stack / Architecture Logicielle**, basé à **Cotono
 Titulaire d'une licence professionnelle en informatique, réseaux et télécommunication, option **architecture logicielle** (ESGIS, 2023 – 2026).
 Passionné par la conception de **systèmes scalables** et l'optimisation des **flux de données**.
 
-🌐 **Portfolio : [bellox1.github.io](https://bellox1.github.io/)** — les projets s'y chargent **en direct depuis l'API GitHub** (aucune carte codée en dur), avec leurs captures reconnues.
+🌐 **Portfolio : [bellox1.github.io](https://bellox1.github.io)** — les projets s'y chargent **en direct depuis l'API GitHub** (aucune carte codée en dur), avec leurs captures reconnues.
 
 ---
 
@@ -22,34 +22,12 @@ Passionné par la conception de **systèmes scalables** et l'optimisation des **
 
 ---
 
-## 🚀 Projets phares
-
-- **Anatomy 3D** — mon projet de fin d'études : visualisation 3D de l'anatomie humaine et auto-évaluation assistée par IA pour les étudiants en médecine (React · Three.js, Laravel, MySQL). [Démo](https://anatomy3d-ten.vercel.app) · [Code](https://github.com/Bellox1/frontend_anatomy3D)
-- **SecureVault** — gestionnaire de mots de passe Zero-Knowledge, avec extension Chrome. [Démo](https://secure-vault.alwaysdata.net) · [Code](https://github.com/Bellox1/SecureVault)
-- **NetStream** — site de streaming d'animés : catalogue, recherche et lecteur responsive (React, Tailwind). [Démo](https://net-stream-coral.vercel.app) · [Code](https://github.com/Bellox1/NetStream)
-- **EventVote** — vote lors d'événements, avec paiement en ligne FedaPay (Laravel, MySQL). [Démo](https://eventvote.alwaysdata.net) · [Code](https://github.com/Bellox1/EventVote)
-- **Eat&Drink** — plateforme e-commerce Laravel de gestion de stands et de produits lors d'événements. [Code](https://github.com/Bellox1/sellproducts_website)
-- **DME Hospital Management** — dossiers médicaux numériques et sécurisés pour les hôpitaux (React, Laravel). [Code](https://github.com/Bellox1/DME)
-- **LogAnalyzer Pro** — outil CLI Python qui lit des logs serveur et génère des rapports d'analyse. [Code](https://github.com/Bellox1/loganalyzer)
-- **TP-NodeJS-Express** — API REST modulaire avec validation et connexion sécurisée (Node.js, Express). [Code](https://github.com/Bellox1/TP-NodeJS-Express)
-
-👉 La liste complète et dynamique de tous mes dépôts publics : **[Tous mes projets](https://bellox1.github.io/all_projet.html)**
-
----
-
 ## 💼 Expérience
 
 - **Eureka Afrika** — Stagiaire Développement & Administration des bases de données · *Sept. 2026 – présent, Calavi*
   Analyse de l'architecture des bases de données, procédures stockées, fonctions et vues **SQL Server** pour applications **.NET**, rapports **Crystal Reports**.
 - **AnyxTech** — Stagiaire Développeur Full Stack · *Mars – Mai 2026, Cotonou*
   Applications web de gestion, dont un module de comptabilité aux normes **OHADA (SYSCOHADA)** à saisie assistée par **OCR**, authentification Google, fonctionnalités d'IA et architecture multi-tenant.
-
----
-
-## 🎓 Formation
-
-- **ESGIS** — Licence professionnelle en Informatique, Réseaux et Télécommunication, option Architecture Logicielle · *2023 – 2026, Cotonou*
-- **Complexe Scolaire Le Verger** — Baccalauréat série D, mention Bien · *2023, Porto-Novo*
 
 ---
 
