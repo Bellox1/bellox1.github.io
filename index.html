@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <title>Matinou Bello — Web Developer</title>
 <meta name="claude:search" content="Portfolio sombre d'un développeur web : grand titre avec pilule verte à la place du O, illustration vectorielle d'une fenêtre de navigateur violette avec portrait, mains, engrenages, étoile et étiquettes PHP et JS. Services, projets, stack et contacts. Style landing page créative néon citron, violet et rose.">
 <meta name="description" content="Portfolio de Matinou Bello, développeur web à Cotonou : Laravel, React, JavaScript, SQL.">
@@ -27,7 +28,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0d0d0f;--bg2:#161618;--ink:#fff;--ink2:#b4b4bc;--line:#2a2a2e;--lime:#d6f36b;--violet:#7467ff;--pink:#f58ccf;--font:'Lexend',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg)}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg);overflow-x:clip}
+/* Thème clair — partagé entre l'index et all_projet via localStorage (« theme ») */
+[data-theme="light"]{color-scheme:light;--bg:#f4f4f6;--bg2:#fff;--ink:#17171f;--ink2:#5c5c6e;--line:#d8d8e0}
+[data-theme="light"] header{background:rgba(244,244,246,.85)}
+[data-theme="light"] nav a.on,[data-theme="light"] nav a:hover{color:#17171f}
+[data-theme="light"] header nav a{color:#17171f}
+[data-theme="light"] .win{border-color:#17171f}
+[data-theme="light"] .wb i{border-color:#17171f}
+[data-theme="light"] .go,[data-theme="light"] .eyebrow{color:#668f00}
+[data-theme="light"] .sim{color:#17171f}
+[data-theme="light"] .pbtn.p{color:#17171f}
+/* Schémas d'architecture en clair : traits et flèches en noir, textes lisibles */
+[data-theme="light"] .dg svg [stroke="#fff"]{stroke:#17171f}
+[data-theme="light"] #ah path{fill:#17171f}
+[data-theme="light"] .dg svg rect[fill="#0d0d0f"]{fill:#fff}
+[data-theme="light"] .dg svg text[fill="#fff"],[data-theme="light"] .dg svg text[fill="#b4b4bc"]{fill:#17171f}
+[data-theme="light"] .dg svg text[fill="#d6f36b"]{fill:#668f00}
+[data-theme="light"] .dg svg text[fill="#f58ccf"]{fill:#c2187a}
+[data-theme="light"] .swirl path{stroke:#e3e3ec}
+[data-theme="light"] .tog::after{left:calc(100% - 11px);background:var(--violet)}
+.tog::after{transition:left .25s}
+button.tog{background:transparent;padding:0;cursor:pointer;font:inherit}
 *,*::before,*::after{box-sizing:inherit;margin:0}
 body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -35,7 +57,11 @@ a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 header{position:fixed;top:0;left:0;right:0;z-index:30;padding-top:env(safe-area-inset-top,0px);background:rgba(13,13,15,.8);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .bar{display:flex;align-items:center;gap:34px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-size:1rem;margin-right:auto}
+.logo{display:flex;align-items:center;gap:10px;font-size:1rem;margin-right:auto;line-height:1}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand .logo{margin-right:0}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand .logo{margin-right:0}
 .tog{width:34px;height:18px;border:2px solid var(--lime);border-radius:99px;position:relative}
 .tog::after{content:"";position:absolute;left:3px;top:3px;width:8px;height:8px;border-radius:50%;background:var(--lime)}
 .logo b{font-weight:700}.logo span{font-weight:300}
@@ -130,7 +156,7 @@ svg.off .dn{opacity:.28;filter:grayscale(1)}
 @keyframes pl{50%{opacity:.2}}
 @media(prefers-reduced-motion:reduce){.pk,.pkn{display:none}}
 @media(max-width:900px){.exg,.c2{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.c3{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
-@media(max-width:620px){.wrap{padding-left:20px;padding-right:20px}.c3{grid-template-columns:1fr}.burger{display:inline-flex}header nav a{font-size:.95rem;color:#fff}.bar{gap:12px}.bub{display:none}.band{margin:30px -40px}
+@media(max-width:620px){.wrap{padding-left:20px;padding-right:20px}.c3{grid-template-columns:1fr}.burger{display:inline-flex}header nav a{font-size:.95rem;color:#fff}.bar{gap:12px}.bub{display:none}.band{margin:30px -40px}.tog{width:44px;height:24px}.tog::after{left:4px;top:3px;width:14px;height:14px}.logo{font-size:1.15rem}.art{width:118%;max-width:none;margin-left:-9%}[data-theme="light"] .tog::after{left:calc(100% - 18px)}
 header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;gap:18px;padding:18px 28px 26px;border-bottom:1px solid var(--line);z-index:9}header nav.open{display:flex}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
@@ -139,7 +165,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <div class="herow">
 <svg class="swirl" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#1d1d21" stroke-width="16" stroke-linecap="round"><path d="M-40 520C180 300 320 640 520 420S760 80 960 160s300 240 330 420"/><path d="M200 -20C120 160 260 260 400 200S640 120 700 300"/><path d="M780 720C860 560 1020 600 1100 480"/></g></svg>
 <header><div class="wrap bar">
-  <a class="logo" href="#accueil"><i class="tog"></i><b>Bellox1</b></a>
+  <div class="brand"><button class="tog themeToggleBtn" type="button" aria-label="Passer au thème clair" aria-pressed="false" title="Changer de thème"></button><a class="logo" href="#accueil"><b>Bellox1</b></a></div>
   <nav id="nav"><a href="#accueil" class="on">Accueil</a><a href="#experience">Expérience</a><a href="#projets">Mes projets</a><a href="#apropos">À propos</a><a href="#contact">Me contacter</a></nav>
     <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span>Menu</span><svg viewBox="-10 -10 20 20" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round"><path d="M0-8V8M-8 0H8M-5.5-5.5L5.5 5.5M5.5-5.5L-5.5 5.5"/></svg></button>
 </div></header>
@@ -239,7 +265,7 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <h2>Un projet <span>en tête ?</span></h2><p>Écrivez-moi, je réponds vite.</p>
 <div class="links"><a href="mailto:mantinoubello123@gmail.com">Email <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 13L13 3M5 3h8v8"/></svg></a><a href="https://github.com/Bellox1" target="_blank" rel="noopener">GitHub <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 13L13 3M5 3h8v8"/></svg></a><a href="https://www.linkedin.com/in/matinoubello" target="_blank" rel="noopener">LinkedIn <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 13L13 3M5 3h8v8"/></svg></a><a href="https://wa.me/2290146862536" target="_blank" rel="noopener">WhatsApp <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 13L13 3M5 3h8v8"/></svg></a><a href="CV.pdf" download="CV_BELLO_Matinou.pdf">CV <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 13L13 3M5 3h8v8"/></svg></a></div></div></section>
 </main>
-<footer><div class="wrap ft"><a class="logo" href="#accueil"><i class="tog"></i><b>Bellox1</b></a><nav><a href="#projets">Mes projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav><span>© 2026 Matinou Bello. Tous droits réservés.</span></div></footer>
+<footer><div class="wrap ft"><div class="brand"><button class="tog themeToggleBtn" type="button" aria-label="Passer au thème clair" aria-pressed="false" title="Changer de thème"></button><a class="logo" href="#accueil"><b>Bellox1</b></a></div><nav><a href="#projets">Mes projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav><span>© 2026 Matinou Bello. Tous droits réservés.</span></div></footer>
 <script>
 document.getElementById("band").innerHTML=(()=>{const t=["Laravel","React","JavaScript","TypeScript","PHP",".NET","SQL Server","MySQL","Node.js","Angular","Docker","Git","CCNA"].map(x=>`<span>${x}</span><span>✦</span>`).join("");return t+t})();
 /* Projets dynamiques : sélection éditable dans data/projects.json, enrichie en direct
@@ -286,6 +312,16 @@ const burger=document.querySelector(".burger"),nav=document.getElementById("nav"
 const setMenu=o=>{nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.firstElementChild.textContent=o?"Fermer":"Menu"};
 burger.addEventListener("click",()=>setMenu(!nav.classList.contains("open")));
 nav.addEventListener("click",e=>{if(e.target.tagName==="A")setMenu(false)});
+/* Bouton thème (pilule à côté du nom, header + footer) — choix global, partagé index + all_projet */
+const themeToggles=document.querySelectorAll(".themeToggleBtn");
+const syncThemeBtn=()=>{const l=document.documentElement.getAttribute("data-theme")==="light";themeToggles.forEach(b=>{b.setAttribute("aria-pressed",l);b.setAttribute("aria-label",l?"Passer au thème sombre":"Passer au thème clair")})};
+syncThemeBtn();
+themeToggles.forEach(b=>b.addEventListener("click",()=>{
+  const next=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";
+  if(next==="light")document.documentElement.setAttribute("data-theme","light");else document.documentElement.removeAttribute("data-theme");
+  try{localStorage.setItem("theme",next)}catch(e){}
+  syncThemeBtn();
+}));
 </script>
 </body>
 </html>
