@@ -1,0 +1,78 @@
+{
+  "githubUser": "Bellox1",
+  "comment": "Source unique des projets mis en avant sur la page d'accueil. Pour ajouter un projet : ajoutez le dépôt sur GitHub, puis une entrée ici avec une capture dans le dossier projets/. Le lien de démo (homepage GitHub), la description GitHub et les étoiles restent récupérés en direct depuis l'API GitHub ; si GitHub est indisponible, ce fichier seul suffit à afficher les cartes.",
+  "projects": [
+    {
+      "repo": "frontend_anatomy3D",
+      "title": "Anatomy 3D",
+      "description": "Mon projet de fin d'études : visualiser l'anatomie osseuse humaine en 3D et s'auto-évaluer, avec un apprentissage assisté par IA pour les étudiants en médecine.",
+      "image": "projets/anatomy.jpg",
+      "demo": "https://anatomy3d-ten.vercel.app",
+      "tags": ["PFE", "React · Three.js", "Laravel", "MySQL"],
+      "order": 1
+    },
+    {
+      "repo": "SecureVault",
+      "title": "SecureVault",
+      "description": "Un gestionnaire de mots de passe Zero-Knowledge, avec extension Chrome.",
+      "image": "projets/securevault.jpg",
+      "demo": "https://secure-vault.alwaysdata.net",
+      "tags": ["Crypto", "SQLite", "JS"],
+      "order": 2
+    },
+    {
+      "repo": "NetStream",
+      "title": "NetStream",
+      "description": "Un site de streaming d'animés : catalogue, recherche et lecteur responsive.",
+      "image": "projets/netstream.jpg",
+      "demo": "https://net-stream-coral.vercel.app",
+      "tags": ["React", "Tailwind", "API REST"],
+      "order": 3
+    },
+    {
+      "repo": "EventVote",
+      "title": "EventVote",
+      "description": "Voter lors d'un événement et payer en ligne avec FedaPay.",
+      "image": "projets/eventvote.jpg",
+      "demo": "https://eventvote.alwaysdata.net",
+      "tags": ["Laravel", "MySQL", "FedaPay"],
+      "order": 4
+    },
+    {
+      "repo": "loganalyzer",
+      "title": "LogAnalyzer Pro",
+      "description": "Un outil en ligne de commande qui lit des logs serveur et sort des rapports.",
+      "image": "projets/loganalyzer.jpg",
+      "demo": "",
+      "tags": ["Python", "CLI"],
+      "order": 5
+    },
+    {
+      "repo": "sellproducts_website",
+      "title": "Eat&Drink",
+      "description": "Plateforme e-commerce Laravel de gestion de stands et de produits lors d'événements : vitrine, panier et demandes de stand.",
+      "image": "projets/eatdrink.jpg",
+      "demo": "",
+      "tags": ["Laravel", "Blade", "E-commerce"],
+      "order": 6
+    },
+    {
+      "repo": "TP-NodeJS-Express",
+      "title": "TP-NodeJS-Express",
+      "description": "Une API REST modulaire avec validation et connexion sécurisée.",
+      "image": "projets/tp-express.jpg",
+      "demo": "",
+      "tags": ["Express", "Node.js"],
+      "order": 7
+    },
+    {
+      "repo": "DME",
+      "title": "DME Hospital Management",
+      "description": "Des dossiers médicaux numériques et sécurisés pour les hôpitaux.",
+      "image": "projets/dme.jpg",
+      "demo": "",
+      "tags": ["React", "Laravel", "Tailwind"],
+      "order": 8
+    }
+  ]
+}
