@@ -12,6 +12,24 @@
       "order": 1
     },
     {
+      "repo": "bulletin-note",
+      "title": "Gestion de bulletin de note scolaire",
+      "description": "Système de gestion des bulletins de note pour le secondaire, développé avec Laravel. Permet la création, la gestion et la publication des bulletins scolaires avec suivi des notes et des moyennes.",
+      "image": "projets/loganalyzer.jpg",
+      "demo": "https://leschevaliers.alwaysdata.net",
+      "tags": ["Laravel", "PHP", "MySQL", "Secondaire"],
+      "order": 9
+    },
+    {
+      "repo": "bello-digital",
+      "title": "BELLO DIGITAL",
+      "description": "Site corporate pour l'agence BELLO DIGITAL, développé avec React. Présentation des services, de l'équipe et des projets de l'agence.",
+      "image": "projets/bellox-digital.PNG",
+      "demo": "https://bellox-digital.belloxdigital.workers.dev",
+      "tags": ["React", "JavaScript", "Site corporate"],
+      "order": 10
+    },
+    {
       "repo": "SecureVault",
       "title": "SecureVault",
       "description": "Un gestionnaire de mots de passe Zero-Knowledge, avec extension Chrome.",
